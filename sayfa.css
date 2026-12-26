@@ -20,7 +20,9 @@ p { color: var(--ink-muted); text-wrap: pretty }
 .soz { grid-area: soz; align-self: end; display: grid; gap: var(--space-5) }
 .soz p { font-size: 24px; line-height: 1.35; max-width: 26ch; color: var(--ink) }
 .liste { grid-area: liste; align-self: start }
-p.liste { color: var(--ink); font: 700 24px/32px var(--font-display) }
+.liste .om-input { flex: 0 1 300px }
+.liste .om-btn { flex: none }
+.tuzak { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%) }
 .sahne { grid-area: sahne; align-self: center; display: grid; justify-items: center; gap: var(--space-4) }
 
 /* Platform iki kat: altta sönük, üstte canlı. Canlı kat aşağıdan yukarı açılır */
@@ -78,6 +80,9 @@ footer .karar { margin-left: var(--space-2) }
   .cizim { width: min(100%, 100svh - 480px, 620px); min-width: min(100%, 260px) }
   .pedallar { gap: var(--space-2) }
   .pedallar button { flex-direction: column; gap: 2px; font-size: 15px }
+  .liste .om-field__row { flex-direction: row; width: 100% }
+  .liste .om-input { flex: 1 1 0; padding-inline: var(--space-4) }
+  .liste .om-btn { padding-inline: var(--space-4) }
   .uygulama { grid-template-columns: minmax(0, 1fr); align-content: center; gap: var(--space-8) }
 }
 /* Her bölüm bir ekran: kaydırma hep bir bölümün başında durur */

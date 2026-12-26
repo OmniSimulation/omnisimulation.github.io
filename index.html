@@ -13,7 +13,7 @@
 <link rel="stylesheet" href="fonts/fonts.css">
 <link rel="stylesheet" href="omni/tokens.css">
 <link rel="stylesheet" href="omni/bundle.css">
-<link rel="stylesheet" href="sayfa.css?v=3">
+<link rel="stylesheet" href="sayfa.css?v=4">
 </head>
 <body>
 <header class="ust">
@@ -40,7 +40,16 @@
         <button type="button" data-is="tumsek"><svg class="om-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M2 17h4c3 0 3-8 6-8s3 8 6 8h4"></path></svg>Tümsek</button>
       </div>
     </div>
-    <p class="liste">Yakında</p>
+    <form class="liste om-field" novalidate>
+      <label class="om-field__label" for="eposta">E-posta</label>
+      <div class="om-field__row">
+        <input class="om-input" id="eposta" name="eposta" type="email" maxlength="254" autocomplete="email" placeholder="ornek@eposta.com" aria-describedby="not">
+        <button class="om-btn">Haber ver</button>
+      </div>
+      <label class="tuzak" aria-hidden="true">Boş bırak<input name="site" tabindex="-1" autocomplete="off"></label>
+      <p class="om-field__note" id="not" role="status">Satışa çıkınca tek bir e-posta.</p>
+      <a class="gizli" href="gizlilik.html">Gizlilik metni</a>
+    </form>
   </section>
 
   <section class="uygulama" aria-labelledby="uyg-b">
@@ -54,6 +63,6 @@
   </section>
 </main>
 
-<script type="module" src="sayfa.js?v=3"></script>
+<script type="module" src="sayfa.js?v=4"></script>
 </body>
 </html>

@@ -119,3 +119,32 @@ else {
 }
 sakin.addEventListener('change', () => { if (!kalkti) return; tur = []; for (const is in dugme) birak(is); h = dort(ORTA); hiz = dort(0); surat = 0; goster(); });
 new IntersectionObserver(([e]) => { gorunur = e.isIntersecting; son = 0; iste(); }).observe($('.cizim'));
+
+// Bekleme listesi: adres Google E-Tablo'ya gider. Alıcı kodu bekleme/kod.gs
+const ALICI = 'https://script.google.com/macros/s/AKfycbw2UdYCaA57rY0iZm2J3N_yC3XbFSZ5oOBttUzVoJ4xzosPE6UdXbnmikaows2D6kEN/exec';
+const NOT = document.documentElement.lang === 'en'
+  ? { gider: 'Sending.', tamam: 'Done. We will email you when it goes on sale.', adres: 'Check your email address.', hata: 'That did not work. Try again in a moment.' }
+  : { gider: 'Gönderiliyor.', tamam: 'Tamam. Satışa çıkınca yazacağız.', adres: 'E-postanı kontrol et.', hata: 'Olmadı. Biraz sonra yeniden dene.' };
+const form = $('form.liste');
+function bildir(is, alan) {
+  const n = $('#not'), yanlis = is !== 'gider' && is !== 'tamam';
+  n.textContent = NOT[is];
+  n.classList.toggle('om-field__note--error', yanlis);
+  $('#eposta').removeAttribute('aria-invalid');
+  if (alan) { alan.setAttribute('aria-invalid', 'true'); alan.focus(); }
+}
+form.addEventListener('submit', async (e) => {
+  e.preventDefault();
+  const adres = $('#eposta'), dugmesi = form.querySelector('button');
+  if (dugmesi.disabled) return;
+  if (!adres.value.trim() || !adres.validity.valid) return bildir('adres', adres);
+  const veri = new URLSearchParams(new FormData(form));
+  veri.set('dil', document.documentElement.lang);
+  dugmesi.disabled = true; bildir('gider');
+  try {
+    const y = await (await fetch(ALICI, { method: 'POST', body: veri, signal: AbortSignal.timeout(20000) })).json();
+    if (y.tamam) { bildir('tamam'); adres.value = ''; }
+    else bildir(y.neden === 'gecersiz' ? 'adres' : 'hata', y.neden === 'gecersiz' ? adres : null);
+  } catch { bildir('hata'); }
+  dugmesi.disabled = false;
+});

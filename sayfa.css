@@ -1,0 +1,89 @@
+/* Tanıtım sayfası. Renk, yazı ve ölçüler omni/ içindeki tokens.css ve bundle.css'ten gelir. */
+*, *::before, *::after { box-sizing: border-box; min-width: 0 }
+html { color-scheme: dark; background: var(--bg-000); -webkit-text-size-adjust: 100% }
+body { margin: 0; background: var(--bg-000); color: var(--ink); font: 400 17px/24px var(--font-text); overflow-x: clip }
+h1, h2, p { margin: 0; padding: 0 }
+h1, h2 { font-family: var(--font-display); font-weight: 700; letter-spacing: -0.015em; line-height: 1.02; text-wrap: balance }
+h1 { font-size: clamp(40px, 7vw, 100px); line-height: 0.98; letter-spacing: -0.025em }
+h1 span { display: block; white-space: nowrap }
+h2 { font-size: clamp(32px, 3.6vw, 50px) }
+p { color: var(--ink-muted); text-wrap: pretty }
+.ust, section, footer { padding-inline: max(var(--space-5), calc((100vw - 1320px) / 2)) }
+.karar { display: inline-block; padding: 2px var(--space-3); border: 1.5px dashed var(--line-control); border-radius: var(--radius-sm); color: var(--ink-muted); font: 600 14px/22px var(--font-display) }
+
+/* İlk ekran */
+.ust { position: absolute; inset: 0 0 auto; z-index: var(--z-content); padding-block: var(--space-6); display: flex; justify-content: space-between; align-items: center }
+.ust .om-ident { height: 40px; width: auto }
+.dil { padding: 10px var(--space-3); margin: -10px calc(-1 * var(--space-3)); border-radius: var(--radius-sm); color: var(--ink-muted); font: 600 16px/24px var(--font-display); text-decoration: none }
+.dil:hover { color: var(--ink) }
+.acilis { min-height: max(100svh, 600px); display: grid; grid-template: "soz sahne" 1fr "liste sahne" 1fr / minmax(0, 6fr) minmax(0, 7fr); gap: var(--space-8); padding-block: 88px var(--space-8) }
+.soz { grid-area: soz; align-self: end; display: grid; gap: var(--space-5) }
+.soz p { font-size: 24px; line-height: 1.35; max-width: 26ch; color: var(--ink) }
+.liste { grid-area: liste; align-self: start }
+p.liste { color: var(--ink); font: 700 24px/32px var(--font-display) }
+.sahne { grid-area: sahne; align-self: center; display: grid; justify-items: center; gap: var(--space-4) }
+
+/* Platform iki kat: altta sönük, üstte canlı. Canlı kat aşağıdan yukarı açılır */
+.cizim { position: relative; width: min(100%, 103svh - 180px); aspect-ratio: 587 / 570 }
+.cizim svg { position: absolute; inset: 0; width: 100%; height: 100%; overflow: visible }
+.tarama { position: absolute; inset: 0 4%; pointer-events: none; visibility: hidden }
+.tarama::before { content: ""; position: absolute; inset: 0 0 auto; height: 2px; background: var(--signal) }
+.tarama::after { content: ""; position: absolute; right: -10px; top: -4px; width: 10px; height: 10px; background: var(--signal) }
+.uyaniyor #canli { animation: ac 1100ms var(--ease-standard) both }
+.uyaniyor .tarama { visibility: visible; animation: tara 1100ms var(--ease-standard) both }
+@keyframes ac { from { clip-path: inset(100% 0 0) } to { clip-path: inset(0) } }
+@keyframes tara { from { transform: translateY(100%) } to { transform: none } }
+
+.pedallar { display: grid; grid-template-columns: repeat(4, 1fr); gap: var(--space-3); width: min(100%, 560px) }
+.pedallar button { display: flex; align-items: center; justify-content: center; gap: var(--space-2); height: 64px; padding: 0 var(--space-2); border: 0; border-radius: var(--radius-lg); background: var(--bg-200); color: var(--ink); font: 700 17px/20px var(--font-display); cursor: pointer; touch-action: manipulation; user-select: none; -webkit-user-select: none; -webkit-touch-callout: none; -webkit-tap-highlight-color: transparent; transition: transform var(--dur-instant) var(--ease-out), background var(--dur-instant) var(--ease-out) }
+.pedallar .om-icon { color: var(--ink-muted) }
+.pedallar button:hover { background: var(--bg-300) }
+.pedallar .basili { transform: scale(var(--scale-press)); background: var(--bg-400) }
+.pedallar .basili .om-icon { color: var(--cat-game) }
+.pedallar button:focus-visible, .indir:focus-visible, .dil:focus-visible { outline: none; box-shadow: var(--focus-ring) }
+
+/* Uygulama */
+.uygulama { display: grid; grid-template-columns: minmax(0, 4fr) minmax(0, 8fr); gap: var(--space-14); align-items: center; padding-block: clamp(56px, 7vw, 96px); background: var(--bg-100) }
+.uygulama > div { display: grid; gap: var(--space-5); justify-items: start }
+.uygulama img { display: block; width: 100%; height: auto; border-radius: var(--radius-xl) }
+.indir { display: inline-flex; align-items: center; gap: var(--space-2); height: var(--size-touch); padding: 0 var(--space-5); border-radius: var(--radius-md); background: var(--bg-300); color: var(--ink); font: 600 16px/20px var(--font-display); text-decoration: none; transition: background var(--dur-fast) var(--ease-out) }
+.indir:hover { background: var(--bg-400) }
+.kucuk { font: 500 15px/20px var(--font-text) }
+
+footer { display: flex; flex-wrap: wrap; gap: var(--space-3) var(--space-8); padding-block: var(--space-8); color: var(--ink-muted); font-size: 15px }
+footer a, .gizli, .ev { color: var(--ink-muted); text-underline-offset: 3px; border-radius: var(--radius-sm) }
+footer a { padding-block: 2px }
+.gizli { justify-self: start; align-self: flex-start; font: 500 13px/18px var(--font-text) }
+footer a:hover, .gizli:hover { color: var(--ink) }
+footer a:focus-visible, .gizli:focus-visible, .ev:focus-visible { outline: none; box-shadow: var(--focus-ring) }
+
+/* Gizlilik metni */
+.metin { max-width: 720px; margin-inline: auto; padding: 136px var(--space-5) 96px }
+.metin h1 { font-size: clamp(40px, 6vw, 64px); margin-bottom: var(--space-5) }
+.metin h2 { font-size: 26px; margin: 44px 0 var(--space-3) }
+.metin p, .metin li { font-size: 17px; line-height: 1.6; color: var(--ink) }
+.metin p + p, .metin ul + p { margin-top: var(--space-3) }
+.metin ul { margin: var(--space-3) 0 0; padding-left: 22px }
+.metin li + li { margin-top: 6px }
+.metin .kucuk { margin-top: 44px; font-size: 15px; color: var(--ink-muted) }
+footer .karar { margin-left: var(--space-2) }
+
+@media (max-width: 860px), (max-aspect-ratio: 4/5) {
+  .ust { padding-block: var(--space-4) }
+  .ust .om-ident { height: 32px }
+  .acilis { grid-template: "soz" auto "sahne" 1fr "liste" auto / minmax(0, 1fr); gap: var(--space-5); padding-block: 72px var(--space-6) }
+  .soz { gap: var(--space-3) }
+  h1 { font-size: clamp(40px, 15vw, 96px) }
+  .soz p { font-size: 18px; max-width: none }
+  .cizim { width: min(100%, 100svh - 480px, 620px); min-width: min(100%, 260px) }
+  .pedallar { gap: var(--space-2) }
+  .pedallar button { flex-direction: column; gap: 2px; font-size: 15px }
+  .uygulama { grid-template-columns: minmax(0, 1fr); gap: var(--space-8) }
+}
+@media (prefers-reduced-motion: reduce) {
+  .uyaniyor #canli, .uyaniyor .tarama { animation: none }
+  .tarama { display: none }
+  .ust .om-ident.is-playing * { animation: none }
+  .pedallar button, .indir { transition: none }
+  .pedallar .basili { transform: none }
+}

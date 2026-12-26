@@ -1,0 +1,123 @@
+/* Canlı Panel — generated from tokens.json */
+:root, [data-theme="dark"] {
+  --bg-000: #02030a;
+  --bg-050: #04060a;
+  --bg-100: #0a0e13;
+  --bg-200: #0f141b;
+  --bg-300: #141b23;
+  --bg-400: #1a2129;
+  --ink: #ededea;
+  --ink-muted: #949aa3;
+  --ink-disabled: #5c6370;
+  --ink-inverse: #0a0e13;
+  --ink-on-accent: #ffffff;
+  --line-subtle: #1f2731;
+  --line-control: #6b7380;
+  --meter-track: #2d3742;
+  --chip-light: #d9dce0;
+  --accent: #2a4dff;
+  --accent-text: #5b8cff;
+  --signal: #ffab00;
+  --cat-live: #e5484d;
+  --cat-game: #5fd08a;
+  --cat-voice: #3d6bff;
+  --cat-music: #f39a3d;
+  --cat-mic: #d9a23a;
+  --cat-prep: var(--signal);
+  --danger-ink: #ff8a8d;
+  --danger-line: var(--cat-live);
+  --danger-surface: #2a1418;
+  --overlay-scrim-strong: #02030ae0;
+  --overlay-scrim: #02030a99;
+  --focus-ring: 0 0 0 2px #02030a, 0 0 0 4px #ededea;
+  --text-on-photo: 0 2px 28px #02030aa6;
+}
+:root {
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-5: 20px;
+  --space-6: 24px;
+  --space-8: 32px;
+  --space-10: 40px;
+  --space-12: 48px;
+  --space-14: 56px;
+  --space-16: 64px;
+  --space-20: 80px;
+  --radius-sm: 6px;
+  --radius-md: 10px;
+  --radius-lg: 14px;
+  --radius-xl: 16px;
+  --radius-full: 999px;
+  --z-stage: 0;
+  --z-scrim: 1;
+  --z-content: 2;
+  --z-boot: 10;
+  --z-toast: 20;
+  --z-modal: 30;
+  --z-system: 40;
+  --size-touch: 48px;
+  --size-touch-web: 44px;
+  --size-control: 52px;
+  --size-chip: 40px;
+  --size-well: 36px;
+  --size-icon: 20px;
+  --size-icon-sm: 18px;
+  --size-tick: 3px;
+  --dur-stagger: 40ms;
+  --dur-attack: 50ms;
+  --dur-instant: 100ms;
+  --dur-fast: 200ms;
+  --dur-base: 300ms;
+  --dur-release: 300ms;
+  --dur-enter: 400ms;
+  --dur-exit: 500ms;
+  --dur-sync: 600ms;
+  --dur-crossfade: 800ms;
+  --dur-blink: 1000ms;
+  --dur-peak-hold: 1000ms;
+  --dur-cycle: 1200ms;
+  --dur-dwell: 4000ms;
+  --dur-timeout: 4000ms;
+  --dur-failsafe: 8000ms;
+  --ease-enter: cubic-bezier(0.05, 0.7, 0.1, 1);
+  --ease-in: cubic-bezier(0.4, 0, 1, 1);
+  --ease-out: ease-out;
+  --ease-standard: ease-in-out;
+  --ease-snap: cubic-bezier(0.2, 0, 0, 1);
+  --ease-spring: linear(0, 0.297 8.3%, 0.728 16.7%, 0.984 25%, 1.065 33.3%, 1.056 41.7%, 1.026 50%, 1.005 58.3%, 0.995 70.8%, 1);
+  --ease-linear: linear;
+  --ease-step: steps(1);
+  --shift-sm: 4px;
+  --shift-md: 8px;
+  --shift-lg: 12px;
+  --shift-xl: 24px;
+  --scale-press: 0.96;
+  --scale-enter: 0.98;
+  --scale-pop: 0.8;
+  --scale-pulse: 2.4;
+  --font-display: "Anek Latin", system-ui, sans-serif;
+  --font-text: Barlow, system-ui, sans-serif;
+  --font-pixel: Tiny5, ui-monospace, monospace;
+}
+.display-xl { font-family: var(--font-display); font-size: 66px; line-height: 1.02; font-weight: 700; letter-spacing: -0.015em; }
+.display-lg { font-family: var(--font-display); font-size: 50px; line-height: 1.02; font-weight: 700; letter-spacing: -0.015em; }
+.display-md { font-family: var(--font-display); font-size: 38px; line-height: 1.05; font-weight: 700; letter-spacing: -0.01em; }
+.heading { font-family: var(--font-display); font-size: 28px; line-height: 32px; font-weight: 700; letter-spacing: -0.01em; }
+.numeral-xl { font-family: var(--font-pixel); font-size: 92px; line-height: 100px; font-weight: 400; }
+.numeral-lg { font-family: var(--font-pixel); font-size: 72px; line-height: 80px; font-weight: 400; }
+.numeral-md { font-family: var(--font-pixel); font-size: 64px; line-height: 72px; font-weight: 400; }
+.timer { font-family: var(--font-display); font-size: 46px; line-height: 46px; font-weight: 700; letter-spacing: -0.01em; }
+.title-lg { font-family: var(--font-display); font-size: 19px; line-height: 22px; font-weight: 700; }
+.title-md { font-family: var(--font-display); font-size: 18px; line-height: 20px; font-weight: 700; }
+.value { font-family: var(--font-display); font-size: 18px; line-height: 20px; font-weight: 700; }
+.button { font-family: var(--font-display); font-size: 16px; line-height: 20px; font-weight: 600; }
+.label { font-family: var(--font-display); font-size: 17px; line-height: 24px; font-weight: 600; letter-spacing: 0.16em; }
+.label-sm { font-family: var(--font-display); font-size: 11px; line-height: 16px; font-weight: 600; letter-spacing: 0.16em; }
+.chip { font-family: var(--font-display); font-size: 10px; line-height: 16px; font-weight: 700; letter-spacing: 0.14em; }
+.body-lg { font-family: var(--font-text); font-size: 20px; line-height: 1.45; font-weight: 400; }
+.body { font-family: var(--font-text); font-size: 17px; line-height: 24px; font-weight: 400; }
+.body-sm { font-family: var(--font-text); font-size: 15px; line-height: 20px; font-weight: 500; }
+.caption { font-family: var(--font-text); font-size: 13px; line-height: 18px; font-weight: 500; }
+.micro { font-family: var(--font-text); font-size: 12px; line-height: 16px; font-weight: 500; }

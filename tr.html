@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<script src="dil.js"></script>
+<title>Omni hareket platformu</title>
+<meta name="description" content="Kokpitini oyunla birlikte hareket ettiren, dört bacaklı platform.">
+<link rel="canonical" href="https://omnisimulation.github.io/tr.html">
+<link rel="alternate" hreflang="tr" href="https://omnisimulation.github.io/tr.html">
+<link rel="alternate" hreflang="en" href="https://omnisimulation.github.io/">
+<link rel="alternate" hreflang="x-default" href="https://omnisimulation.github.io/">
+<meta name="theme-color" content="#02030a">
+<link rel="icon" href="gorsel/simge.svg" type="image/svg+xml">
+<link rel="stylesheet" href="fonts/fonts.css">
+<link rel="stylesheet" href="omni/tokens.css">
+<link rel="stylesheet" href="omni/bundle.css">
+<link rel="stylesheet" href="sayfa.css?v=4">
+</head>
+<body>
+<header class="ust">
+  <svg class="om-ident is-playing" viewBox="0 -38 396 140" role="img" aria-label="Omni"><defs><mask id="om-ident-draw" maskUnits="userSpaceOnUse" x="-80" y="-80" width="160" height="160"><circle class="om-ident__draw" r="42" pathLength="1" transform="rotate(-45)"></circle></mask></defs><g class="om-ident__slide"><g transform="translate(52 50)"><g mask="url(#om-ident-draw)"><path d="M7.7-51.43A52 52 0 1 0 51.43-7.7H31.06A32 32 0 1 1 7.7-31.06z"></path></g><circle class="om-ident__heal" r="42"></circle></g><path class="om-ident__letter" style="--i: 0" d="M118 100V38a38 38 0 0 1 76 0v62h-20V38a18 18 0 0 0-36 0v62zM174 100V38a38 38 0 0 1 76 0v62h-20V38a18 18 0 0 0-36 0v62z"></path><path class="om-ident__letter" style="--i: 1" d="M268 100V44a44 44 0 0 1 88 0v56h-20V44a24 24 0 0 0-48 0v56z"></path><path class="om-ident__letter" style="--i: 2" d="M374 0h20v100h-20z"></path><g class="om-ident__jx"><g class="om-ident__jy"><g class="om-ident__pop"><rect class="om-ident__pixel" x="372" y="-38" width="24" height="24"></rect></g></g></g></g></svg>
+  <a class="dil" href="./#en" lang="en" hreflang="en">English</a>
+</header>
+
+<main>
+  <section class="acilis" aria-labelledby="baslik">
+    <div class="soz">
+      <h1 id="baslik"><span>Oyun ekranda</span> <span>kalmasın.</span></h1>
+      <p>Kokpitini oyunla birlikte hareket ettiren platform.</p>
+    </div>
+    <div class="sahne">
+      <div class="cizim" role="img" aria-label="Dört bacak üstünde oyuncu kokpiti: koltuk, direksiyon, pedallar ve ekran">
+        <svg id="sonuk" viewBox="121 -30 587 570" aria-hidden="true"></svg>
+        <svg id="canli" viewBox="121 -30 587 570" aria-hidden="true"></svg>
+        <span class="tarama"></span>
+      </div>
+      <div class="pedallar" role="group" aria-label="Platformu oynat">
+        <button type="button" data-is="gaz"><svg class="om-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 13l6-6 6 6M6 19l6-6 6 6"></path></svg>Gaz</button>
+        <button type="button" data-is="fren"><svg class="om-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 5l6 6 6-6M6 11l6 6 6-6M5 21h14"></path></svg>Fren</button>
+        <button type="button" data-is="viraj"><svg class="om-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 20v-6a6 6 0 0 1 6-6h7M15 4l4 4-4 4"></path></svg>Viraj</button>
+        <button type="button" data-is="tumsek"><svg class="om-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M2 17h4c3 0 3-8 6-8s3 8 6 8h4"></path></svg>Tümsek</button>
+      </div>
+    </div>
+    <form class="liste om-field" novalidate>
+      <label class="om-field__label" for="eposta">E-posta</label>
+      <div class="om-field__row">
+        <input class="om-input" id="eposta" name="eposta" type="email" maxlength="254" autocomplete="email" placeholder="ornek@eposta.com" aria-describedby="not">
+        <button class="om-btn">Haber ver</button>
+      </div>
+      <label class="tuzak" aria-hidden="true">Boş bırak<input name="site" tabindex="-1" autocomplete="off"></label>
+      <p class="om-field__note" id="not" role="status">Satışa çıkınca tek bir e-posta.</p>
+      <a class="gizli" href="gizlilik.html">Gizlilik metni</a>
+    </form>
+  </section>
+
+  <section class="uygulama" aria-labelledby="uyg-b">
+    <div>
+      <h2 id="uyg-b">Sen başlat. Sen durdur.</h2>
+      <p>Hareketi ve titreşimi kendine göre ayarla.</p>
+      <a class="indir" href="https://github.com/OmniSimulation/omni-releases/releases/latest/download/OmniKurulum.exe"><svg class="om-icon om-icon--sm" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v11M7 11l5 5 5-5M5 20h14"></path></svg>Windows için indir</a>
+      <p class="kucuk">Erken sürüm.</p>
+    </div>
+    <img src="gorsel/uygulama.png" width="1280" height="800" loading="lazy" alt="Omni uygulaması: solda dört bacağın yüksekliğiyle kokpit, sağda başlatma düğmesi ve etki gücü ayarları">
+  </section>
+</main>
+
+<script type="module" src="sayfa.js?v=4"></script>
+</body>
+</html>

@@ -80,9 +80,9 @@ footer .karar { margin-left: var(--space-2) }
   .pedallar button { flex-direction: column; gap: 2px; font-size: 15px }
   .uygulama { grid-template-columns: minmax(0, 1fr); align-content: center; gap: var(--space-8) }
 }
-/* Her bölüm bir ekran: kaydırma bölüm başına yakınsa oraya oturur */
+/* Her bölüm bir ekran: kaydırma hep bir bölümün başında durur */
 @media (min-width: 861px) and (min-height: 640px) and (min-aspect-ratio: 4/5) {
-  html { scroll-snap-type: y proximity }
+  html { scroll-snap-type: y mandatory }
   .acilis, .uygulama { scroll-snap-align: start }
 }
 @media (prefers-reduced-motion: reduce) {

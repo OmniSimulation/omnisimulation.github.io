@@ -124,7 +124,7 @@ new IntersectionObserver(([e]) => { gorunur = e.isIntersecting; son = 0; iste();
 const ALICI = 'https://script.google.com/macros/s/AKfycbw2UdYCaA57rY0iZm2J3N_yC3XbFSZ5oOBttUzVoJ4xzosPE6UdXbnmikaows2D6kEN/exec';
 const NOT = document.documentElement.lang === 'en'
   ? { gider: 'Sending.', tamam: 'Done. We will email you when it goes on sale.', adres: 'Check your email address.', hata: 'That did not work. Try again in a moment.' }
-  : { gider: 'Gönderiliyor.', tamam: 'Tamam. Satışa çıkınca yazacağız.', adres: 'E-postanı kontrol et.', hata: 'Olmadı. Biraz sonra yeniden dene.' };
+  : { gider: 'Gönderiliyor.', tamam: 'Kaydedildi. Satışa çıkınca e-posta gönderilecek.', adres: 'E-posta adresini kontrol edin.', hata: 'Gönderilemedi. Biraz sonra yeniden deneyin.' };
 const form = $('form.liste');
 function bildir(is, alan) {
   const n = $('#not'), yanlis = is !== 'gider' && is !== 'tamam';
